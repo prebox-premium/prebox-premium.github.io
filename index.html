@@ -166,5 +166,17 @@ If any template link does not work, please report it on our Issue Report page.
 </div>
 
 </div>
+function searchTemplates(){
+  let input = document.getElementById("searchInput").value.toLowerCase();
+  let packs = document.querySelectorAll(".pack");
+  packs.forEach(pack => {
+    let title = pack.querySelector("h2").innerText.toLowerCase();
+    if(title.includes(input)){
+      pack.style.display = "block";
+    } else {
+      pack.style.display = "none";
+    }
+  });
+}
 </body>
 </html>
