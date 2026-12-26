@@ -64,7 +64,7 @@ body{margin:0;font-family:Arial;background:#ffffff;color:#000;text-align:center}
 function filterCat(cat, btn){
   document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
-  document.querySelectorAll('.pack').forEach(p=>{
+  document.querySelectorAll('.pack,.card').forEach(p=>{
     if(cat==='all' || p.dataset.cat===cat){
       p.style.display='block';
     } else {
